@@ -1,11 +1,1 @@
-&rarr;&rarr;&rarr;&rarr;&rarr;&rarr;&rarr;&rarr;
-
-&rarr;&rarr;&rarr;&rarr;&rarr;&rarr;&rarr;&rarr;
-
-&rarr;&rarr;&rarr;&rarr;&rarr;&rarr;&rarr;&rarr;
-
-&rarr;&rarr;&rarr;&rarr;&rarr;&rarr;&rarr;&rarr;
-
-&rarr;&rarr;&rarr;&rarr;&rarr;&rarr;&rarr;&rarr;
-
-&rarr;&rarr;&rarr;&rarr;&rarr;&rarr;&rarr;&rarr;
+Please refer to the right
