@@ -1,5 +1,4 @@
 # 회원
-# 회원
 ## 로그인
 <pre><code>POST /users/login</code></pre>
 * Request
