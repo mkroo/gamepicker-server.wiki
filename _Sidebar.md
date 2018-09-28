@@ -1,10 +1,10 @@
 * 회원
-    - [로그인](/ansrl0107/GamePickerAPI/wiki/회원#로그인)
-    - [회원가입](/ansrl0107/GamePickerAPI/wiki/회원#회원가입)
-    - [회원탈퇴](/ansrl0107/GamePickerAPI/wiki/회원#회원탈퇴)
-    - [개인 프로필 가져오기](/ansrl0107/GamePickerAPI/wiki/회원#개인-프로필-가져오기)
-    - [유저 프로필 가져오기](/ansrl0107/GamePickerAPI/wiki/회원#유저-프로필-가져오기)
-    - [개인 프로필 수정](/ansrl0107/GamePickerAPI/wiki/회원#개인-프로필-수정)
+    - [로그인](/ansrl0107/GamePickerAPI/wiki/로그인)
+    - [회원가입](/ansrl0107/GamePickerAPI/wiki/회원가입)
+    - [회원탈퇴](/ansrl0107/GamePickerAPI/wiki/회원탈퇴)
+    - [개인 프로필 가져오기](/ansrl0107/GamePickerAPI/wiki/개인-프로필-가져오기)
+    - [유저 프로필 가져오기](/ansrl0107/GamePickerAPI/wiki/유저-프로필-가져오기)
+    - [개인 프로필 수정](/ansrl0107/GamePickerAPI/wiki/개인-프로필-수정)
 
 * 커뮤니티
     - [글 작성](#글-작성)
