@@ -1,4 +1,4 @@
-1. [회원](/ansrl0107/GamePickerAPI/wiki/회원)
+# [회원](/ansrl0107/GamePickerAPI/wiki/회원)
     - [로그인](/ansrl0107/GamePickerAPI/wiki/회원#로그인)
     - [회원가입](/ansrl0107/GamePickerAPI/wiki/회원#회원가입)
     - [회원탈퇴](/ansrl0107/GamePickerAPI/wiki/회원#회원탈퇴)
