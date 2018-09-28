@@ -1,11 +1,11 @@
-[회원](https://github.com/ansrl0107/GamePickerAPI/wiki/회원)
+[users](https://github.com/ansrl0107/GamePickerAPI/wiki/users)
 
-[커뮤니티](https://github.com/ansrl0107/GamePickerAPI/wiki/커뮤니티)
+[talks](https://github.com/ansrl0107/GamePickerAPI/wiki/talks)
 
-[게임](https://github.com/ansrl0107/GamePickerAPI/wiki/게임)
+[games](https://github.com/ansrl0107/GamePickerAPI/wiki/games)
 
-[댓글](https://github.com/ansrl0107/GamePickerAPI/wiki/댓글)
+[comments](https://github.com/ansrl0107/GamePickerAPI/wiki/comments)
 
-[플랫폼](https://github.com/ansrl0107/GamePickerAPI/wiki/플랫폼)
+[tags](https://github.com/ansrl0107/GamePickerAPI/wiki/tags)
 
-[태그](https://github.com/ansrl0107/GamePickerAPI/wiki/태그)
+[platforms](https://github.com/ansrl0107/GamePickerAPI/wiki/platforms)
