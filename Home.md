@@ -1,1 +1,35 @@
-Welcome to the GamePickerAPI wiki!
+* 회원
+    - [로그인](/ansrl0107/GamePickerAPI/wiki/로그인)
+    - [회원가입](/ansrl0107/GamePickerAPI/wiki/회원가입)
+    - [회원탈퇴](/ansrl0107/GamePickerAPI/wiki/회원탈퇴)
+    - [개인 프로필 가져오기](/ansrl0107/GamePickerAPI/wiki/개인-프로필-가져오기)
+    - [유저 프로필 가져오기](/ansrl0107/GamePickerAPI/wiki/유저-프로필-가져오기)
+    - [개인 프로필 수정](/ansrl0107/GamePickerAPI/wiki/개인-프로필-수정)
+
+* 커뮤니티
+    - [게시물 작성](/ansrl0107/GamePickerAPI/wiki/게시물-작성)
+    - [인기 게시물 가져오기](/ansrl0107/GamePickerAPI/wiki/인기-게시물-가져오기)
+    - [추천 게시물 가져오기](/ansrl0107/GamePickerAPI/wiki/추천-게시물-가져오기)
+    - [최신 게시물 가져오기](/ansrl0107/GamePickerAPI/wiki/최신-게시물-가져오기)
+    - [게시물 수정](/ansrl0107/GamePickerAPI/wiki/게시물-수정)
+    - [게시물 삭제](/ansrl0107/GamePickerAPI/wiki/게시물-삭제)
+    - [게시물 추천](/ansrl0107/GamePickerAPI/wiki/게시물-추천)
+    - [게시물 비추천](/ansrl0107/GamePickerAPI/wiki/게시물-비추천)
+    - [게시물 댓글 달기](/ansrl0107/GamePickerAPI/wiki/게시물-댓글-달기)
+    - [게시물 댓글 가져오기](/ansrl0107/GamePickerAPI/wiki/게시물-댓글-가져오기)
+    - [게시물 댓글 수정](/ansrl0107/GamePickerAPI/wiki/게시물-댓글-수정)
+    - [게시물 댓글 삭제](/ansrl0107/GamePickerAPI/wiki/게시물-댓글-삭제)
+* 게임
+    - [게임 추가](/ansrl0107/GamePickerAPI/wiki/게임-추가)
+    - [검색어로 게임 찾기](/ansrl0107/GamePickerAPI/wiki/검색어로-게임-찾기)
+    - [추천 게임 가져오기](/ansrl0107/GamePickerAPI/wiki/추천-게임-가져오기)
+    - [게임 수정](/ansrl0107/GamePickerAPI/wiki/게임-수정)
+    - [게임 삭제](/ansrl0107/GamePickerAPI/wiki/게임-삭제)
+    - [게임 댓글 달기](/ansrl0107/GamePickerAPI/wiki/게임-댓글-달기)
+    - [게임 댓글 가져오기](/ansrl0107/GamePickerAPI/wiki/게임-댓글-가져오기)
+    - [게임 댓글 수정](/ansrl0107/GamePickerAPI/wiki/게임-댓글-수정)
+    - [게임 댓글 삭제](/ansrl0107/GamePickerAPI/wiki/게임-댓글-삭제)
+* 태그
+    - [태그 가져오기](/ansrl0107/GamePickerAPI/wiki/태그-가져오기)
+* 플랫폼
+    - [플랫폼 가져오기](/ansrl0107/GamePickerAPI/wiki/플랫폼-가져오기)
