@@ -1,15 +1,15 @@
-### [users](https://github.com/ansrl0107/GamePickerAPI/wiki/users)
+### 회원
 1. 로그인
 1. 회원가입
 1. 회원탈퇴
 1. 개인 프로필 가져오기
 1. 개인 프로필 수정
-### [talks](https://github.com/ansrl0107/GamePickerAPI/wiki/talks)
+### 커뮤니티
 
-### [games](https://github.com/ansrl0107/GamePickerAPI/wiki/games)
+### 게임
 
-### [comments](https://github.com/ansrl0107/GamePickerAPI/wiki/comments)
+### 댓글
 
-### [tags](https://github.com/ansrl0107/GamePickerAPI/wiki/tags)
+### 태그
 
-### [platforms](https://github.com/ansrl0107/GamePickerAPI/wiki/platforms)
+### 플랫폼
