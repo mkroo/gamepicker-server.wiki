@@ -24,7 +24,6 @@
     - [검색어로 게임 찾기](/ansrl0107/GamePickerAPI/wiki/검색어로-게임-찾기)
     - [추천 게임 가져오기](/ansrl0107/GamePickerAPI/wiki/추천-게임-가져오기)
     - [게임 수정](/ansrl0107/GamePickerAPI/wiki/게임-수정)
-    - [게임 삭제](/ansrl0107/GamePickerAPI/wiki/게임-삭제)
     - [게임 댓글 달기](/ansrl0107/GamePickerAPI/wiki/게임-댓글-달기)
     - [게임 댓글 가져오기](/ansrl0107/GamePickerAPI/wiki/게임-댓글-가져오기)
     - [게임 댓글 수정](/ansrl0107/GamePickerAPI/wiki/게임-댓글-수정)
