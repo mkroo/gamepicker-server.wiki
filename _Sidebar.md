@@ -31,6 +31,8 @@
     - [게임 댓글 삭제](/ansrl0107/GamePickerAPI/wiki/게임-댓글-삭제)
 * 태그
     - [태그 가져오기](/ansrl0107/GamePickerAPI/wiki/태그-가져오기)
+    - [태그 추가하기](/ansrl0107/GamePickerAPI/wiki/태그-추가하기)
+    - [태그 삭제하기](/ansrl0107/GamePickerAPI/wiki/태그-삭제하기)
 * 플랫폼
     - [플랫폼 가져오기](/ansrl0107/GamePickerAPI/wiki/플랫폼-가져오기)
     - [플랫폼 추가하기](/ansrl0107/GamePickerAPI/wiki/플랫폼-추가하기)
