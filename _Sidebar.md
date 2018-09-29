@@ -33,3 +33,5 @@
     - [태그 가져오기](/ansrl0107/GamePickerAPI/wiki/태그-가져오기)
 * 플랫폼
     - [플랫폼 가져오기](/ansrl0107/GamePickerAPI/wiki/플랫폼-가져오기)
+    - [플랫폼 추가하기](/ansrl0107/GamePickerAPI/wiki/플랫폼-추가하기)
+    - [플랫폼 삭제하기](/ansrl0107/GamePickerAPI/wiki/플랫폼-삭제하기)
