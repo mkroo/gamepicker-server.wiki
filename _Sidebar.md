@@ -9,9 +9,6 @@
 * 커뮤니티
     - [게시물 작성](/ansrl0107/GamePickerAPI/wiki/게시물-작성)
     - [게시물 가져오기](/ansrl0107/GamePickerAPI/wiki/게시물-가져오기)
-    - [인기 게시물 가져오기](/ansrl0107/GamePickerAPI/wiki/인기-게시물-가져오기)
-    - [추천 게시물 가져오기](/ansrl0107/GamePickerAPI/wiki/추천-게시물-가져오기)
-    - [최신 게시물 가져오기](/ansrl0107/GamePickerAPI/wiki/최신-게시물-가져오기)
     - [게시물 수정](/ansrl0107/GamePickerAPI/wiki/게시물-수정)
     - [게시물 삭제](/ansrl0107/GamePickerAPI/wiki/게시물-삭제)
     - [게시물 추천](/ansrl0107/GamePickerAPI/wiki/게시물-추천)
