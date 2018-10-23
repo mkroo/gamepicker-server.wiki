@@ -30,10 +30,6 @@
     - [게임 평가](/ansrl0107/GamePickerAPI/wiki/게임-평가)
     - [게임 평가 점수 조회](/ansrl0107/GamePickerAPI/wiki/게임-정보-작성)
 * 태그
-    - [태그 작성](/ansrl0107/GamePickerAPI/wiki/태그-작성)
     - [태그 조회](/ansrl0107/GamePickerAPI/wiki/태그-조회)
-    - [태그 삭제](/ansrl0107/GamePickerAPI/wiki/태그-삭제)
 * 플랫폼
-    - [플랫폼 작성](/ansrl0107/GamePickerAPI/wiki/플랫폼-작성)
     - [플랫폼 조회](/ansrl0107/GamePickerAPI/wiki/플랫폼-조회)
-    - [플랫폼 삭제](/ansrl0107/GamePickerAPI/wiki/플랫폼-삭제)
