@@ -28,7 +28,7 @@
     - [게임 댓글 수정](/ansrl0107/GamePickerAPI/wiki/게임-댓글-수정)
     - [게임 댓글 삭제](/ansrl0107/GamePickerAPI/wiki/게임-댓글-삭제)
     - [게임 평가](/ansrl0107/GamePickerAPI/wiki/게임-평가)
-    - [게임 평가 점수 조회](/ansrl0107/GamePickerAPI/wiki/게임-정보-작성)
+    - [게임 평가 점수 조회](/ansrl0107/GamePickerAPI/wiki/게임-평가-점수-조회)
 * 태그
     - [태그 조회](/ansrl0107/GamePickerAPI/wiki/태그-조회)
 * 플랫폼
