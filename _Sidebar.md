@@ -13,6 +13,7 @@
     - [게시물 조회](/ansrl0107/GamePickerAPI/wiki/게시물-조회)
     - [게시물 수정](/ansrl0107/GamePickerAPI/wiki/게시물-수정)
     - [게시물 삭제](/ansrl0107/GamePickerAPI/wiki/게시물-삭제)
+    - [게시물 댓글 조회](/ansrl0107/GamePickerAPI/wiki/게시물-댓글-조회)
     - [게시물 댓글 작성](/ansrl0107/GamePickerAPI/wiki/게시물-댓글-작성)
     - [게시물 댓글 수정](/ansrl0107/GamePickerAPI/wiki/게시물-댓글-수정)
     - [게시물 댓글 삭제](/ansrl0107/GamePickerAPI/wiki/게시물-댓글-삭제)
