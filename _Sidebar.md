@@ -18,6 +18,7 @@
     - [게시물 댓글 수정](/ansrl0107/GamePickerAPI/wiki/게시물-댓글-수정)
     - [게시물 댓글 삭제](/ansrl0107/GamePickerAPI/wiki/게시물-댓글-삭제)
 * 게임
+    - [모든 게임 정보 조회](/ansrl0107/GamePickerAPI/wiki/모든-게임-정보-조회)
     - [게임 정보 작성](/ansrl0107/GamePickerAPI/wiki/게임-정보-작성)
     - [게임 정보 조회](/ansrl0107/GamePickerAPI/wiki/게임-정보-조회)
     - [게임 정보 수정](/ansrl0107/GamePickerAPI/wiki/게임-정보-수정)
