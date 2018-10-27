@@ -10,7 +10,7 @@
 1. [작성한 게시물 댓글 조회](/ansrl0107/GamePickerAPI/wiki/작성한-게시물-댓글-조회)
 1. [평가한 게임 조회](/ansrl0107/GamePickerAPI/wiki/평가한-게임-조회)
 1. [찜한 게임 조회](/ansrl0107/GamePickerAPI/wiki/찜한-게임-조회)
-1. [작성한 게임 댓글 조회](/ansrl0107/GamePickerAPI/wiki/유저-게임-댓글-조회)
+1. [작성한 게임 댓글 조회](/ansrl0107/GamePickerAPI/wiki/작성한-게임-댓글-조회)
 
 # 커뮤니티
 1. [모든 게시물 조회](/ansrl0107/GamePickerAPI/wiki/모든-게시물-조회)
